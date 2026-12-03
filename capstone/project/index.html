@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foodie | Delicious Food Delivered to You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+  <!-- Skip Link for Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header & Navigation (Flexbox) -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand-logo">Foodie</a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#order-inquiry">Order &amp; App</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#order-inquiry" class="btn btn-outline">Login</a>
+        <a href="#order-inquiry" class="btn btn-primary">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Banner (Flexbox + Keyframe Animation) -->
+    <section class="hero-section hero-animate" aria-labelledby="hero-heading">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <h1 id="hero-heading" class="hero-title">
+            Delicious food, delivered to you
+          </h1>
+          <p class="hero-subtitle">
+            Order from your favorite restaurants and get your meal delivered fast,
+            fresh, and hot. Discover the best food in your city with Foodie!
+          </p>
+          <a href="#restaurants" class="btn btn-primary btn-lg">Order Now</a>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80"
+            alt="Assorted freshly prepared restaurant dishes served on a table"
+            class="hero-image"
+          />
+        </div>
+      </div>
+
+      <!-- Location & Category Search Bar -->
+      <form class="search-bar" action="#restaurants" method="get" aria-label="Search Restaurants">
+        <div class="search-field">
+          <label for="delivery-location" class="sr-only">Enter your location</label>
+          <input
+            id="delivery-location"
+            name="location"
+            type="text"
+            placeholder="Enter your location"
+          />
+        </div>
+
+        <div class="search-field">
+          <label for="food-category" class="sr-only">Category</label>
+          <select id="food-category" name="category">
+            <option value="all">All Categories</option>
+            <option value="pizza">Pizza</option>
+            <option value="burgers">Burgers</option>
+            <option value="sushi">Sushi</option>
+            <option value="indian">Indian</option>
+            <option value="chinese">Chinese</option>
+            <option value="desserts">Desserts</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Search</button>
+      </form>
+    </section>
+
+    <!-- Browse by Category (CSS Grid) -->
+    <section id="categories" class="section" aria-labelledby="categories-heading">
+      <h2 id="categories-heading" class="section-title">Browse by Category</h2>
+
+      <div class="categories-grid">
+        <article class="category-card">
+          <span class="category-emoji" aria-hidden="true">🍕</span>
+          <h3>Pizza</h3>
+        </article>
+        <article class="category-card">
+          <span class="category-emoji" aria-hidden="true">🍔</span>
+          <h3>Burgers</h3>
+        </article>
+        <article class="category-card">
+          <span class="category-emoji" aria-hidden="true">🍣</span>
+          <h3>Sushi</h3>
+        </article>
+        <article class="category-card">
+          <span class="category-emoji" aria-hidden="true">🍛</span>
+          <h3>Indian</h3>
+        </article>
+        <article class="category-card">
+          <span class="category-emoji" aria-hidden="true">🍜</span>
+          <h3>Chinese</h3>
+        </article>
+        <article class="category-card">
+          <span class="category-emoji" aria-hidden="true">🧁</span>
+          <h3>Desserts</h3>
+        </article>
+      </div>
+    </section>
+
+    <!-- Featured Restaurants + Filter Sidebar (CSS Grid) -->
+    <section id="restaurants" class="section" aria-labelledby="restaurants-heading">
+      <div class="section-header-row">
+        <h2 id="restaurants-heading" class="section-title">Featured Restaurants</h2>
+      </div>
+
+      <div class="restaurants-layout">
+        <!-- Optional Filter Sidebar -->
+        <aside class="filter-sidebar" aria-label="Restaurant Filters">
+          <h3>Quick Filters</h3>
+          <form class="sidebar-form" action="#" method="get">
+            <fieldset class="filter-group">
+              <legend>Delivery Time</legend>
+              <label class="check-label">
+                <input type="checkbox" name="fast" checked />
+                <span>Under 30 mins</span>
+              </label>
+              <label class="check-label">
+                <input type="checkbox" name="free-delivery" />
+                <span>Free Delivery</span>
+              </label>
+            </fieldset>
+
+            <fieldset class="filter-group">
+              <legend>Dietary</legend>
+              <label class="check-label">
+                <input type="checkbox" name="veg" />
+                <span>Pure Veg</span>
+              </label>
+              <label class="check-label">
+                <input type="checkbox" name="top-rated" />
+                <span>4.5+ Rating</span>
+              </label>
+            </fieldset>
+          </form>
+        </aside>
+
+        <!-- Restaurant Cards Grid -->
+        <div class="restaurants-grid">
+          <article class="restaurant-card">
+            <img
+              src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80"
+              alt="Wood-fired artisan pizza topped with fresh basil and mozzarella"
+              class="restaurant-img"
+            />
+            <div class="restaurant-body">
+              <h3>Pizza Palace</h3>
+              <p class="restaurant-cuisine">Pizza, Italian</p>
+              <div class="restaurant-meta">
+                <span class="rating">&#9733; 4.8</span>
+                <a href="#order-inquiry" class="order-link">View Menu &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <img
+              src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
+              alt="Double gourmet burger with melted cheese and sesame bun"
+              class="restaurant-img"
+            />
+            <div class="restaurant-body">
+              <h3>Burger Hub</h3>
+              <p class="restaurant-cuisine">Burgers, Fast Food</p>
+              <div class="restaurant-meta">
+                <span class="rating">&#9733; 4.6</span>
+                <a href="#order-inquiry" class="order-link">View Menu &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <img
+              src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=800&q=80"
+              alt="Assorted fresh salmon and avocado sushi rolls on a serving platter"
+              class="restaurant-img"
+            />
+            <div class="restaurant-body">
+              <h3>Sushi World</h3>
+              <p class="restaurant-cuisine">Sushi, Japanese</p>
+              <div class="restaurant-meta">
+                <span class="rating">&#9733; 4.7</span>
+                <a href="#order-inquiry" class="order-link">View Menu &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <img
+              src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=800&q=80"
+              alt="Traditional Indian curry bowls served with warm naan bread and spices"
+              class="restaurant-img"
+            />
+            <div class="restaurant-body">
+              <h3>Spice Route</h3>
+              <p class="restaurant-cuisine">Indian, Curry</p>
+              <div class="restaurant-meta">
+                <span class="rating">&#9733; 4.5</span>
+                <a href="#order-inquiry" class="order-link">View Menu &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promo Offers (CSS Grid) -->
+    <section id="offers" class="section promo-band" aria-labelledby="offers-heading">
+      <div class="section-container">
+        <h2 id="offers-heading" class="section-title">Promo Offers</h2>
+        <div class="offers-grid">
+          <article class="offer-card">
+            <span class="offer-icon" aria-hidden="true">🎉</span>
+            <p>Get <strong>30% OFF</strong> on your first order!</p>
+          </article>
+
+          <article class="offer-card">
+            <span class="offer-icon" aria-hidden="true">🚚</span>
+            <p><strong>Free delivery</strong> on orders above $20</p>
+          </article>
+
+          <article class="offer-card">
+            <span class="offer-icon" aria-hidden="true">🍔</span>
+            <p><strong>Buy 1 Get 1 Free</strong> on Burgers every Friday</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- What Our Customers Say (CSS Grid) -->
+    <section id="testimonials" class="section" aria-labelledby="testimonials-heading">
+      <h2 id="testimonials-heading" class="section-title">What Our Customers Say</h2>
+
+      <div class="testimonials-grid">
+        <article class="testimonial-card">
+          <div class="avatar-badge" aria-hidden="true">SM</div>
+          <p class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          <p class="quote">
+            &ldquo;Foodie makes ordering food so easy and quick! The delivery is always on
+            time and the food is hot.&rdquo;
+          </p>
+          <p class="customer-name">Sarah M.</p>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="avatar-badge" aria-hidden="true">JL</div>
+          <p class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          <p class="quote">
+            &ldquo;Great selection of restaurants and amazing offers. Highly recommend to
+            all food lovers!&rdquo;
+          </p>
+          <p class="customer-name">James L.</p>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="avatar-badge" aria-hidden="true">PS</div>
+          <p class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          <p class="quote">
+            &ldquo;The app is super user-friendly and the customer support is fantastic.
+            Love Foodie!&rdquo;
+          </p>
+          <p class="customer-name">Priya S.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Quick Order / Catering Inquiry Form -->
+    <section id="order-inquiry" class="section" aria-labelledby="inquiry-heading">
+      <h2 id="inquiry-heading" class="section-title">Order Support &amp; Party Catering</h2>
+
+      <form class="inquiry-form" action="#" method="post">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="customer-name">Your Name</label>
+            <input
+              id="customer-name"
+              name="name"
+              type="text"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="customer-email">Email Address</label>
+            <input
+              id="customer-email"
+              name="email"
+              type="email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="delivery-notes">Delivery Address or Catering Details</label>
+          <textarea
+            id="delivery-notes"
+            name="notes"
+            rows="4"
+            placeholder="Share your address, favorite restaurant, or group order request..."
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Submit Request</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer (Flexbox + SVG Social Icons) -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand-logo">Foodie</a>
+        <p>&copy; 2026 Foodie Delivery. All rights reserved.</p>
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#restaurants">Restaurants</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+      </ul>
+
+      <div class="social-links" aria-label="Social Media">
+        <a href="#order-inquiry" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8A3.2 3.2 0 1 0 15.2 12 3.2 3.2 0 0 0 12 8.8Zm5.25-2.1a1.15 1.15 0 1 1-1.15 1.15 1.15 1.15 0 0 1 1.15-1.15Z" />
+          </svg>
+        </a>
+        <a href="#order-inquiry" aria-label="X / Social">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+          </svg>
+        </a>
+        <a href="#top" aria-label="Back to Top">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 5l-7 7h4.5v7h5v-7H19l-7-7Z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
